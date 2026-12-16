@@ -1,0 +1,6 @@
+dms
+quickshell
+matugen
+cava
+qt6-qtmultimedia
+i2c-tools

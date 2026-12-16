@@ -1,0 +1,6 @@
+source "$KIT/config.env"; source "$KIT/scripts/lib.sh"
+. /etc/os-release; [[ $ID == fedora ]] || die "not Fedora"
+log "Fedora $VERSION_ID"
+id -nG | grep -qw wheel || die "user is not in wheel"
+curl -fsI --max-time 10 https://copr.fedorainfracloud.org >/dev/null || die "no network (try: nmtui)"
+log "preflight ok"

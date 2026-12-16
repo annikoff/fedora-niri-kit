@@ -1,0 +1,12 @@
+// Your overrides: included last, wins over DMS-generated files.
+input {
+    keyboard {
+        xkb {
+            layout "us,ru"
+            options "grp:alt_shift_toggle"
+        }
+    }
+}
+binds {
+    Mod+Shift+S { screenshot; }
+}

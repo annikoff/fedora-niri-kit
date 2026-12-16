@@ -1,0 +1,16 @@
+NetworkManager-wifi
+NetworkManager-tui
+bluez
+linux-firmware
+fwupd
+tuned-ppd
+polkit
+accountsservice
+xdg-utils
+xdg-user-dirs
+git
+stow
+btop
+curl
+vim-minimal
+bash-completion

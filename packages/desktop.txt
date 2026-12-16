@@ -1,0 +1,12 @@
+niri
+xwayland-satellite
+xdg-desktop-portal-gnome   # screencast portal niri expects (libs only, no GNOME Shell)
+xdg-desktop-portal-gtk     # file chooser
+gnome-keyring
+pipewire
+pipewire-pulseaudio
+wireplumber
+mesa-dri-drivers
+qt6-qtwayland
+adw-gtk3-theme
+qt6ct
